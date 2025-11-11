@@ -37,6 +37,6 @@ class ReviewController extends Controller
         $review->save();
 
         // Save hone ke baad index page pe redirect karenge
-        return redirect('/')->with('success');
+        return redirect('/')->with('success','successfull');
     }
 }
