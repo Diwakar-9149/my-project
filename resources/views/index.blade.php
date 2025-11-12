@@ -14,7 +14,7 @@
         <ul class="nav-links">
             <li><a href="{{asset('skill')}}">Skill</a></li>
             <li><a href="{{asset('about')}}">About</a></li>
-            <li><a href="#">Services</a></li>
+            <li><a href="{{asset('service')}}">Services</a></li>
             <li><a href="#">Contact</a></li>
         </ul>
     </nav>
@@ -24,7 +24,7 @@
                 <h3>Hello,It's Me</h3>
                 <h1>Raja</h1>
                 <h3>And I'm</h3>
-                <p>a Developer with extensive experience for over 3 years.<br>
+                <p>a Developer with extensive experience for over 1 years.<br>
                     expertise is to create and website design,Frontend design,and....</p>
             </div>
             <div class="user">
@@ -47,7 +47,7 @@
                 @if(session('success'))
                <div class="alert alert-success">{{ session('success') }}</div>
                @endif
-                <form id="reviewForm" method="post" action="/review">
+                <form id="reviewForm" method="post" action="/review" autocomplete="off">
                     @csrf
                     <label for="userName">Name:</label>
                     <input type="text" id="userName" name="userName" required>

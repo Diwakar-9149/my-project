@@ -28,6 +28,10 @@ Route::get("skill",function(){
     return view('skill');
 })->name('skill');
 
+Route::get('/service',function(){
+    return view('service');
+})->name('service');
+
 //form ke liye
 Route::get('/', [ReviewController::class, 'index']);
 //Route::get('/review', [ReviewController::class, 'create']);

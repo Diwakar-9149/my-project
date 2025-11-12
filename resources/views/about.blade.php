@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Me</title>
-  <link rel="stylesheet" href="{{ asset('css/about.css') }}" />
+  <link rel="stylesheet" href="{{asset('css/about.css') }}" />
 </head>
 <body>
   <section class="about-section">
@@ -14,7 +14,7 @@
       </div>
       <div class="about-content">
         <h2>About Me</h2>
-        <h3>I'm Raja — Web Designer</h3>
+        <h3>I'm Raja — Web Developer</h3>
         <p>
           I’m a passionate and creative <strong>Web Developer</strong> with a focus on
           crafting visually appealing, user-friendly, and responsive websites.
@@ -27,7 +27,7 @@
         <div class="about-info">
           <p><strong>Name:</strong> Raja Diwakar</p>
           <p><strong>Email:</strong> raja@example.com</p>
-          <p><strong>Location:Bareilly</strong> India</p>
+          <p><strong>Location:</strong> India</p>
         </div>
 
         <div class="about-buttons">

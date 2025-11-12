@@ -1,130 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Skills</title>
-  <style>
-    * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
-}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills</title>
 
-body {
-  background-color: #f7f7f7;
-  color: #333;
-}
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-.skill-section {
-  padding: 80px 10%;
-  background: linear-gradient(to right, #e0e7ff, #ffffff);
-}
+    <!-- Google Font (optional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 
-.skill-section h2 {
-  text-align: center;
-  font-size: 2rem;
-  color: #4f46e5;
-  margin-bottom: 10px;
-}
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color:lightgray;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
 
-.skill-section p {
-  text-align: center;
-  margin-bottom: 40px;
-  font-size: 1rem;
-  color: #555;
-}
+        section#skills {
+            padding: 80px 0;
+            text-align: center;
+            
+        }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 25px;
-}
+        section#skills h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #222;
+        }
 
-.skill-card {
-  background: #fff;
-  padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease;
-}
+        section#skills p.subtitle {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 50px;
+        }
 
-.skill-card:hover {
-  transform: translateY(-5px);
-}
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
 
-.skill-card h3 {
-  margin-bottom: 15px;
-  color: #4f46e5;
-  font-size: 1.2rem;
-}
+        .skill-card {
+            background: white;
+            width: 280px;
+            border-radius: 15px;
+            padding: 30px 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 10);
+            transition: all 0.3s ease;
+        }
 
-.skill-bar {
-  background: #e5e7eb;
-  border-radius: 10px;
-  height: 10px;
-  overflow: hidden;
-}
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 15);
+        }
 
-.skill-level {
-  height: 100%;
-  background: #4f46e5;
-  border-radius: 10px;
-  transition: width 0.5s ease-in-out;
-}
-  </style>
+        .skill-card i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .skill-card h4 {
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: #222;
+        }
+
+        .skill-card p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* Color accents */
+        .text-primary { color: #007bff; }
+        .text-success { color: #28a745; }
+        .text-warning { color: #ffc107; }
+    </style>
 </head>
 <body>
-  <section class="skill-section">
-    <div class="container">
-      <h2>My Skills</h2>
-      <p>Here are some of my technical skills and expertise in web design and development.</p>
 
-      <div class="skills-grid">
+<section id="skills">
+    <h2>💼 My Skills</h2>
+    <p class="subtitle">Technologies & Tools I work with</p>
+
+    <div class="skills-container">
+
         <div class="skill-card">
-          <h3>HTML5</h3>
-          <div class="skill-bar">
-            <div class="skill-level" style="width: 60%"></div>
-          </div>
+            <i class="fa-solid fa-code text-primary"></i>
+            <h4>Web Development</h4>
+            <p>HTML, CSS, JavaScript, PHP, Laravel</p>
         </div>
 
         <div class="skill-card">
-          <h3>CSS3</h3>
-          <div class="skill-bar">
-            <div class="skill-level" style="width: 50%"></div>
-          </div>
+            <i class="fa-solid fa-database text-success"></i>
+            <h4>Database Management</h4>
+            <p>MySQL</p>
         </div>
 
         <div class="skill-card">
-          <h3>JavaScript</h3>
-          <div class="skill-bar">
-            <div class="skill-level" style="width: 40%"></div>
-          </div>
+            <i class="fa-solid fa-gears text-warning"></i>
+            <h4>Tools & Frameworks</h4>
+            <p>Git, VS Code,Tailwind CSS</p>
         </div>
 
-        <div class="skill-card">
-          <h3>PHP</h3>
-          <div class="skill-bar">
-            <div class="skill-level" style="width: 60%"></div>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <h3>Photoshop</h3>
-          <div class="skill-bar">
-            <div class="skill-level" style="width: 40%"></div>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <h3>Laravel</h3>
-          <div class="skill-bar">
-            <div class="skill-level" style="width: 50%"></div>
-          </div>
-        </div>
-      </div>
     </div>
-  </section>
+</section>
+
 </body>
 </html>
